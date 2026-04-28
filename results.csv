@@ -1,0 +1,4 @@
+approach,peak_memory_mb
+naive,293
+optimized,27
+quantized,7

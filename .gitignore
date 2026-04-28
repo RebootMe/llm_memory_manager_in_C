@@ -1,0 +1,5 @@
+gpt2_weights.bin
+main
+__pycache__/
+*.pyc
+.DS_Store
